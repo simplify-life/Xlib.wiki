@@ -1,4 +1,4 @@
-Welcome to the C-11-Timer wiki!
+Welcome to the C++11-XLib wiki!
 
 You can use timer like the code main.cpp.
 * ## step1: `XTime::getInstance()->doPertime(...)`
