@@ -1,7 +1,8 @@
 Welcome to the C-11-Timer wiki!
+
 You can use timer like the code main.cpp.
-step1: `XTime::getInstance()->doPertime(...)`
-step2: add loop 
+* ## step1: `XTime::getInstance()->doPertime(...)`
+* ## step2: add loop 
 `     while (true)`
     `{`
         `XTimer::getInstance()->mainLoop();`
