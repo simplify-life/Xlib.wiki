@@ -7,5 +7,7 @@ You can use timer like the code main.cpp.
     `{`
         `XTimer::getInstance()->mainLoop();`
     `}`
+
 this my test result:
+
 ![C++11 Timer test_result](https://github.com/xiaominghe2014/C-11-Timer/blob/master/img_test_result.png?raw=true)
