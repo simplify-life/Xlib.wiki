@@ -3,23 +3,23 @@
 ![XLIB](http://tb.himg.baidu.com/sys/portrait/item/3adfe89c80e5b1b1e6b581e5aea2e505)
 ##What is XLIB?
 
+---
 **Xlib is a collection of c + + commonly used functions and basic components.   
 It is for the purpose of cross-platform and reuse.   
 Including the logging system, thread pool, timer, TCP communications, and so on.  
 You can easily use it in your program.**
 
----
 ##Usage
-
+---
 
 ###1. [log](#log)
 ###2. [thread](#thread)
 ###3. [timer](#timer)
 ###4. [socket](#socket)
 
-<h3 id='log'>log </h3>
+<h4 id='log'>log </h4>
 
-```C
+```C++
     //set log level
     LOG_SET(LOG_LEVEL::L_ALL); 
     //you can set the specified log file to record
@@ -35,9 +35,9 @@ You can easily use it in your program.**
     LOG_I("%s",s.c_str());
     
 ```
-<h3 id='thread'> thread pool</h3>
+<h4 id='thread'> thread pool</h4>
 
-```C
+```C++
     auto fun = []
     {
         std::this_thread::sleep_for(std::chrono::seconds(rand()%50));
@@ -57,9 +57,9 @@ You can easily use it in your program.**
     pool->addTask(fun);
     pool->detach();
 ```
-<h3 id='timer'>timer</h3>
+<h4 id='timer'>timer</h4>
 
-```C
+```C++
     /**at first,you defined a timer's attributes:
         1.repeate number
         2.the number of seconds 
@@ -80,9 +80,9 @@ You can easily use it in your program.**
     };
 ```
 
-<h3 id='socket'> Socket</h3>
+<h4 id='socket'> Socket</h4>
 
-```C
+```C++
 
     /** Below is the tcp server test code*/
      xlib::net::XSocketTCP server;
@@ -97,19 +97,16 @@ You can easily use it in your program.**
     LOG_I(s.c_str());
     tcp->Send(chutf8.c_str(), sizeof(chutf8));
 ```
----
 ##Notes
-
+---
 1. *Compile environment*: need GCC 4.8 or above, more than clang3.1.     
 2. *Test*: the whole project, on the MAC and centos test has no problem. Perform the make, then run the generated script.
 
----
 ##Q&A
-
+---
 You have any question, welcome to discuss.  
 And I also hope that we can put forward valuable Suggestions and comments. You can contact me through the following :
 
     *Email:xiaominghe2014@gmail.com
     * QQ: 229827701
-
 
