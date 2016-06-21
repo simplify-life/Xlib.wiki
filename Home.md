@@ -1,7 +1,7 @@
 
 
 ![XLIB](http://tb.himg.baidu.com/sys/portrait/item/3adfe89c80e5b1b1e6b581e5aea2e505)
-#What is XLIB?
+##What is XLIB?
 
 **Xlib is a collection of c + + commonly used functions and basic components.   
 It is for the purpose of cross-platform and reuse.   
@@ -9,15 +9,15 @@ Including the logging system, thread pool, timer, TCP communications, and so on.
 You can easily use it in your program.**
 
 ---
-#Usage
+##Usage
 
 
-##1. [log](#log)
-##2. [thread](#thread)
-##3. [timer](#timer)
-##4. [socket](#socket)
+###1. [log](#log)
+###2. [thread](#thread)
+###3. [timer](#timer)
+###4. [socket](#socket)
 
-<h3 id='log'> [log](https://github.com/xiaominghe2014/C-11-XLib/blob/master/src/XLog.h) </h3>
+<h3 id='log'>log </h3>
 
 ```C
     //set log level
@@ -35,7 +35,7 @@ You can easily use it in your program.**
     LOG_I("%s",s.c_str());
     
 ```
-<h3 id='thread'> [thread pool](https://github.com/xiaominghe2014/C-11-XLib/blob/master/src/XThread.h)</h3>
+<h3 id='thread'> thread pool</h3>
 
 ```C
     auto fun = []
@@ -57,7 +57,7 @@ You can easily use it in your program.**
     pool->addTask(fun);
     pool->detach();
 ```
-<h3 id='timer'> [timer](https://github.com/xiaominghe2014/C-11-XLib/blob/master/src/XTime.h)</h3>
+<h3 id='timer'>timer</h3>
 
 ```C
     /**at first,you defined a timer's attributes:
@@ -80,7 +80,7 @@ You can easily use it in your program.**
     };
 ```
 
-<h3 id='socket'> [Socket](https://github.com/xiaominghe2014/C-11-XLib/blob/master/src/net/XSocket.h)</h3>
+<h3 id='socket'> Socket</h3>
 
 ```C
 
